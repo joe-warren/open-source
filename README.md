@@ -11,5 +11,4 @@ This list is incomplete; you can help by expanding it.
 * To build up a publicly visible portfolio of work, to help with getting hired/acquiring commercial work.
 * To build up a platform or ecosystem which can then be leveraged. 
 * In the context of "work for hire": to reassure the party paying for the work that it can be maintained in the absence of the party doing the work.
- 
-
+* Because they're being paid to work on it.
